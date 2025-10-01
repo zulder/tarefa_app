@@ -1,0 +1,75 @@
+/* Reset CSS Global Completo */
+
+/* Box sizing padrão para todos os elementos */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remover margens e paddings padrão */
+body, h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+dl, dd, ol, ul, figure, hr, fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+/* Remover lista de estilos */
+ul, ol {
+  list-style: none;
+}
+
+/* Remover estilos de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remover estilos de imagens */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Remover bordas de elementos interativos */
+button, input, select, textarea {
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  outline: none;
+}
+
+/* Garantir que os botões tenham cursor */
+button {
+  cursor: pointer;
+}
+
+/* Remover estilos de tabelas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Garantir que o HTML ocupe toda a altura */
+html, body {
+  height: 100%;
+  font-family: sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remover estilos de citações */
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: '';
+}
+
+/* Reset para elementos HTML5 que podem ter display diferente */
+article, aside, details, figcaption, figure,
+footer, header, main, menu, nav, section {
+  display: block;
+}
